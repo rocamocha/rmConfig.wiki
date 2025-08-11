@@ -7,13 +7,13 @@ To the right of the event list from top to bottom, you will find:
 2. Condition string preview
 3. String libraries
 
-## Inspector
+# Inspector
 The condition inspector allows you to remove conditions, and edit values for the Reactive Music configuration values such as `allowFallback`. The inspector also allows you to reorder conditions for easier readability / organization.
 
-## Preview
+# Preview
 The string preview allows you to create new events with the current string, add the current string to the selected event, or edit the string directly. `IMPORTANT⚠️:` do not use commas (`,`) or quotes (`"`) in the string preview to construct your condition. Please reference the events from the default `.rmc` file or a working Reactive Music `.yaml` to see how the events in the editor should be input. You should _not_ need to type your strings manually unless you are using Reactive Music's biome searching functionality or are declaring a modded dimension or biome.
 
-## Library
+# Library
 The condition string library consists of three lists. From left to right, they contain:
 1. Reactive Music event triggers
 2. Configurable biomes
