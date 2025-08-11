@@ -13,3 +13,4 @@ To get started:
 - Saving as a `.yaml` is used when you are finished with your project, or are ready to test it in-game. `.yaml` files do not support disabled events.
 - Saving as a `.rmc` is useful for creating presets, managing multiple versions without cluttering the Reactive Music UI, or keeping unfinished projects without creating a broken or invalid `.yaml`. `.rmc` files will not be recognized by Reactive Music.
 
+<img width="1186" height="713" alt="Screenshot 2025-08-11 014248" src="https://github.com/user-attachments/assets/9e1f8f80-716b-4921-a9fd-6edf299ab179" />
