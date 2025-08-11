@@ -1,3 +1,4 @@
 Welcome to the rmConfig wiki!
 
-[[Getting Started]]
+- [[Getting Started]]
+- [[The Event Editor]]
